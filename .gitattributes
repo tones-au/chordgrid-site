@@ -1,0 +1,6 @@
+# LF in the repository, always.
+#
+# GitHub Pages reads CNAME straight out of the blob, and a trailing carriage
+# return in it makes the custom domain silently fail to bind — which presents as
+# the domain serving a 404 while every setting looks correct.
+* text=auto eol=lf

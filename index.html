@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChordGrid — a MIDI chord instrument</title>
+<meta name="description" content="ChordGrid turns a phone or tablet into a MIDI chord instrument. Play by scale degree, sweep inversions with a fader.">
+<!-- No web fonts, no analytics, no third-party requests. See privacy-policy.html. -->
+<style>
+  :root {
+    --bg: #0B0C0D;
+    --surface: #1C1F22;
+    --hairline: #33383D;
+    --bevel: #32373C;
+    --text: #E8E6E3;
+    --muted: #8A8F94;
+    --accent: #FF6B2C;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 44rem; margin: 0 auto; padding: 5rem 1.5rem 5rem; }
+  header { display: flex; align-items: center; gap: 1rem; margin-bottom: 3rem; }
+  .name { font-size: 1.9rem; font-weight: 600; letter-spacing: -0.03em; }
+  .name span { color: var(--accent); }
+  h1 {
+    font-size: 2.4rem;
+    line-height: 1.15;
+    letter-spacing: -0.03em;
+    margin: 0 0 1.25rem;
+  }
+  .lede { font-size: 1.2rem; color: var(--muted); margin: 0 0 2.5rem; max-width: 34rem; }
+  h2 {
+    font-size: 0.78rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 3rem 0 1rem;
+  }
+  ul { margin: 0; padding: 0; list-style: none; }
+  li {
+    background: var(--surface);
+    border: 1px solid var(--hairline);
+    border-top-color: var(--bevel);
+    border-radius: 3px;
+    padding: 0.9rem 1.1rem;
+    margin-bottom: 0.5rem;
+  }
+  li b { display: block; margin-bottom: 0.15rem; }
+  li span { color: var(--muted); font-size: 0.95rem; }
+  a { color: var(--accent); }
+  footer {
+    margin-top: 4rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--hairline);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <svg width="40" height="40" viewBox="0 0 64 64" aria-hidden="true">
+      <g fill="none" stroke="#E8E6E3" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter">
+        <path d="M 28 12 L 12 12 L 12 52 L 28 52"/>
+        <path d="M 36 12 L 52 12 L 52 52 L 36 52"/>
+      </g>
+      <path d="M 52 34 L 41 34" stroke="#FF6B2C" stroke-width="6" stroke-linecap="square"/>
+    </svg>
+    <div class="name">Chord<span>Grid</span></div>
+  </header>
+
+  <h1>A MIDI chord instrument for stage and studio.</h1>
+
+  <p class="lede">ChordGrid turns a phone or tablet into a MIDI controller for
+  hardware synths, samplers and DAWs. It sends note data over USB and produces no
+  audio of its own.</p>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>
+      <b>Every chord in the key, under your hand</b>
+      <span>Seven rows, one per scale degree, filled with the chord palette for
+      that degree. Thirteen scales.</span>
+    </li>
+    <li>
+      <b>A fader for inversions</b>
+      <span>Sweeps the held chord through its voicings, one voice at a time, so
+      the harmony flows rather than jumps.</span>
+    </li>
+    <li>
+      <b>Velocity under the hand</b>
+      <span>Hold a chord with one finger and slide a second anywhere on the grid
+      to set how hard it plays.</span>
+    </li>
+    <li>
+      <b>Nothing leaves the device</b>
+      <span>No account, no analytics, no network permission at all.</span>
+    </li>
+  </ul>
+
+  <h2>Links</h2>
+  <ul>
+    <li><b><a href="/privacy-policy">Privacy policy</a></b></li>
+  </ul>
+
+  <footer>ChordGrid is made by Tones AU.
+  <a href="mailto:admin@tones-au.com">admin@tones-au.com</a></footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ChordGrid — Privacy Policy</title>
+<meta name="description" content="ChordGrid collects no data. It ships without the Android internet permission.">
+<!--
+  No web fonts, no analytics, no third-party requests of any kind.
+
+  A privacy policy for an app whose whole claim is that it cannot talk to the
+  network would be a poor place to load a font from someone else's server. The
+  page is one file and it asks nothing of anybody.
+-->
+<style>
+  :root {
+    --bg: #0B0C0D;
+    --surface: #141618;
+    --hairline: #33383D;
+    --text: #E8E6E3;
+    --muted: #8A8F94;
+    --accent: #FF6B2C;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Helvetica Neue", Helvetica, Arial, system-ui, sans-serif;
+    font-size: 17px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 4rem 1.5rem 6rem; }
+  header { display: flex; align-items: center; gap: 0.85rem; margin-bottom: 3rem; }
+  .mark { flex: 0 0 auto; }
+  .name { font-size: 1.35rem; font-weight: 600; letter-spacing: -0.02em; }
+  .name span { color: var(--accent); }
+  h1 { font-size: 2rem; line-height: 1.2; letter-spacing: -0.025em; margin: 0 0 0.4rem; }
+  .updated { color: var(--muted); font-size: 0.95rem; margin: 0 0 2.5rem; }
+  h2 {
+    font-size: 1.15rem;
+    letter-spacing: -0.01em;
+    margin: 2.75rem 0 0.75rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--hairline);
+  }
+  p { margin: 0 0 1.1rem; }
+  ul { margin: 0 0 1.1rem; padding-left: 1.3rem; }
+  li { margin-bottom: 0.5rem; }
+  strong { color: var(--text); }
+  a { color: var(--accent); }
+  .lede {
+    font-size: 1.2rem;
+    line-height: 1.55;
+    background: var(--surface);
+    border: 1px solid var(--hairline);
+    border-radius: 3px;
+    padding: 1.25rem 1.4rem;
+    margin-bottom: 2rem;
+  }
+  footer {
+    margin-top: 4rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--hairline);
+    color: var(--muted);
+    font-size: 0.9rem;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <!-- The ChordGrid mark: C and G cut as square brackets facing each other,
+         with the G's spur in the accent. Same geometry as the app draws. -->
+    <svg class="mark" width="34" height="34" viewBox="0 0 64 64" aria-hidden="true">
+      <g fill="none" stroke="#E8E6E3" stroke-width="6" stroke-linecap="square" stroke-linejoin="miter">
+        <path d="M 28 12 L 12 12 L 12 52 L 28 52"/>
+        <path d="M 36 12 L 52 12 L 52 52 L 36 52"/>
+      </g>
+      <path d="M 52 34 L 41 34" stroke="#FF6B2C" stroke-width="6" stroke-linecap="square"/>
+    </svg>
+    <div class="name">Chord<span>Grid</span></div>
+  </header>
+
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated 13 August 2026</p>
+
+  <p class="lede">ChordGrid does not collect, transmit, store or share any personal data.</p>
+
+  <p>This is not a policy of intent. The app ships without the Android
+  <code>INTERNET</code> permission, so it is not capable of sending anything
+  anywhere. You can check this yourself: the permissions list on the Google Play
+  listing is empty.</p>
+
+  <h2>What the app does with information</h2>
+
+  <p><strong>Your settings.</strong> Key, mode, voicing preferences, MIDI channel
+  and the rest are saved on your device so the app opens the way you left it. They
+  stay on the device, they are never uploaded, and they are removed when you
+  uninstall the app.</p>
+
+  <p><strong>MIDI.</strong> ChordGrid sends note and controller messages over USB
+  to whatever instrument or computer you connect. That data goes to your
+  equipment and nowhere else. The app does not record what you play.</p>
+
+  <h2>What the app does not do</h2>
+
+  <ul>
+    <li>No account, no sign-in, no email address.</li>
+    <li>No analytics, telemetry, usage statistics or crash reporting.</li>
+    <li>No advertising, and no advertising identifier.</li>
+    <li>No location, contacts, camera, microphone, photos or files.</li>
+    <li>No third-party SDKs that collect data.</li>
+    <li>No network requests of any kind. The app is fully functional in airplane mode.</li>
+  </ul>
+
+  <h2>Children</h2>
+
+  <p>ChordGrid is a tool for musicians and is not directed at children. It
+  collects no data from anyone, of any age.</p>
+
+  <h2>Changes</h2>
+
+  <p>If a future version of ChordGrid ever collects anything, this policy will be
+  updated before that version is released, and the change will be described in
+  the release notes rather than left here to be discovered.</p>
+
+  <h2>Contact</h2>
+
+  <p>Questions about this policy:
+  <a href="mailto:admin@tones-au.com">admin@tones-au.com</a></p>
+
+  <footer>
+    ChordGrid is made by Tones AU. This page loads no fonts, scripts, cookies or
+    trackers.
+  </footer>
+
+</div>
+</body>
+</html>
