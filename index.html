@@ -1,5 +1,10 @@
 <!doctype html>
-<html lang="en-AU">
+<!--
+  data-appstore is the App Store switch: "soon" shows a dimmed, unlinked badge;
+  "live" shows the real link. One word, nothing else to edit. Flip it the day
+  Apple approves, and put the kettle on.
+-->
+<html lang="en-AU" data-appstore="soon">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -56,6 +61,28 @@
   li b { display: block; margin-bottom: 0.15rem; }
   li span { color: var(--muted); font-size: 0.95rem; }
   a { color: var(--accent); }
+  .stores { display: flex; gap: 0.6rem; flex-wrap: wrap; margin: 0 0 0.5rem; }
+  .store {
+    display: inline-block;
+    padding: 0.7rem 1.3rem;
+    border-radius: 3px;
+    border: 1px solid var(--hairline);
+    border-top-color: var(--bevel);
+    background: var(--surface);
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .store.primary { background: var(--accent); border-color: var(--accent); color: #0B0C0D; }
+  .store small { display: block; font-weight: 400; font-size: 0.72rem; color: inherit; opacity: 0.75; }
+  .store.primary small { opacity: 0.8; }
+  /* The two App Store variants. The html[data-appstore] attribute decides
+     which one exists; the other is display:none, not merely dimmed, so the
+     "soon" badge can never be tapped and the live one never reads as dead. */
+  .store.soon { color: var(--muted); cursor: default; }
+  .store.soon em { font-style: normal; color: var(--accent); font-size: 0.7rem; letter-spacing: 0.12em; vertical-align: 0.1em; margin-left: 0.5rem; }
+  html[data-appstore="soon"] .appstore-live { display: none; }
+  html[data-appstore="live"] .appstore-soon { display: none; }
   footer {
     margin-top: 4rem;
     padding-top: 1.75rem;
@@ -85,6 +112,23 @@
   instrument. It sends note data over USB to hardware synths, samplers and DAWs,
   and it has a small synth voice of its own, so it plays through the device with
   nothing attached.</p>
+
+  <div class="stores">
+    <a class="store primary"
+       href="https://play.google.com/store/apps/details?id=com.chordgrid.chordgrid">
+      Get it on Google Play
+      <small>Android 7.0 or later</small>
+    </a>
+    <a class="store appstore-live"
+       href="https://apps.apple.com/au/app/id6806938281">
+      Download on the App Store
+      <small>iPhone and iPad</small>
+    </a>
+    <span class="store soon appstore-soon">
+      App Store<em>SOON</em>
+      <small>iPhone and iPad, in review now</small>
+    </span>
+  </div>
 
   <h2>What it does</h2>
   <ul>
@@ -117,8 +161,8 @@
     <li>
       <b>Nothing about you is collected</b>
       <span>No account, no analytics, no crash reporting, no tracking, no
-      advertising. The network is used for one thing: letting Google Play
-      confirm a purchase.</span>
+      advertising. The network is used for one thing: letting Google Play or
+      the App Store confirm a purchase.</span>
     </li>
   </ul>
 
